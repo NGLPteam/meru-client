@@ -6787,7 +6787,7 @@ __metadata:
     redis: "npm:4.7.0"
     regenerator-runtime: "npm:^0.14.1"
     rehype-raw: "npm:^7.0.0"
-    relay-compiler: "npm:^16.2.0"
+    relay-compiler: "npm:^21.0.1"
     relay-runtime: "npm:^16.2.0"
     remark-gfm: "npm:^4.0.0"
     sharp: "npm:^0.33.4"
@@ -8621,12 +8621,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"relay-compiler@npm:^16.2.0":
-  version: 16.2.0
-  resolution: "relay-compiler@npm:16.2.0"
+"relay-compiler@npm:^21.0.1":
+  version: 21.0.1
+  resolution: "relay-compiler@npm:21.0.1"
   bin:
     relay-compiler: cli.js
-  checksum: 10c0/8d7a681dc0e8113f347fd38d6834893dd2e24f502dc480f0239c50122eac0029dbe2b947d3f8d655804df70a87a8a676df090508ee378b50a6b8d9ff75727d33
+  checksum: 10c0/b8d59a181386b1df019f36bf4375afd43a3c6208789a037d84b20047d01f3c6765fde958aa8e1870aab5c784ff134ac5012f1626da14bb69524d5562f28d78f7
   languageName: node
   linkType: hard
 
