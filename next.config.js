@@ -86,6 +86,25 @@ const nextConfig = {
     },
   },
   compiler,
+  // Because we need runtime env vars, we need to avoid generating any pages at
+  // buildtime. This (or any) top-level dynamic segment ensures we opt all
+  // routes out of Next's buildtime generation.
+  //
+  // Keep this rewrite here, not in middleware: Next 15.5+ doesn't cache pages
+  // that are rewritten in middleware.
+  async rewrites() {
+    return {
+      beforeFiles: [
+        {
+          // Same exclusions as the middleware matcher, plus `/dynamic` itself, so
+          // paths already rewritten by middleware aren't prefixed twice.
+          source:
+            "/:path((?!dynamic(?:/|$)|api|_next/static|_next/image|favicon.ico).*)",
+          destination: "/dynamic/:path",
+        },
+      ],
+    };
+  },
   webpack: (config) => {
     config.resolve.alias.canvas = false;
     return config;

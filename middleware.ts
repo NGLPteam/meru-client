@@ -71,10 +71,6 @@ export async function middleware(request: NextRequest) {
     }
   }
 
-  // Because we need runtime env vars, we need to avoid generating any pages at
-  // buildtime. This (or any) top-level dyanmic segment ensures we opt all
-  // routes out of Next's buildtime generation.
-  return NextResponse.rewrite(
-    new URL(`/dynamic${pathname}${paramsString}`, request.url),
-  );
+  // All other paths get their `/dynamic` prefix from `rewrites` in next.config.js.
+  return NextResponse.next();
 }
