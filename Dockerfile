@@ -24,7 +24,9 @@ ENV PORT=3000
 ENV WDP_APP=frontend
 
 # COMMON ENVS
+# x-release-please-start-version
 ENV NEXT_PUBLIC_VERSION="1.0.0"
+# x-release-please-end
 ENV NEXT_PUBLIC_ORDER_PATH_OPTIONS="props.volume.sortable_number,props.sortable_number,props.id"
 
 # SCRAMBLED RUNTIME ENVS
