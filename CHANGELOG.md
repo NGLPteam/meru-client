@@ -1,0 +1,18 @@
+# Changelog
+
+## [1.0.1](https://github.com/NGLPteam/meru-client/compare/v1.0.0...v1.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* return 404 for direct requests to /dynamic ([0851106](https://github.com/NGLPteam/meru-client/commit/0851106af38216695c2d24a0e7a33639caa3000b))
+
+
+### CI
+
+* **deps:** bump the github-actions group across 2 directories with 5 updates ([75c99be](https://github.com/NGLPteam/meru-client/commit/75c99be06cae4aa3fffa135ff6d584e6716cd38e))
+
+
+### Chores
+
+* **deps:** add mise, do minor node & yarn upgrades, add release please and dependabot config ([#24](https://github.com/NGLPteam/meru-client/issues/24)) ([583e223](https://github.com/NGLPteam/meru-client/commit/583e223db7bfcbc4bb89d87dbc6444ea6ea74ba8))
