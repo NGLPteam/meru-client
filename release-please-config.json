@@ -4,16 +4,9 @@
   "include-component-in-tag": false,
   "packages": {
     ".": {
-      "release-type": "simple",
+      "release-type": "node",
       "package-name": "meru-client",
       "changelog-path": "CHANGELOG.md",
-      "extra-files": [
-        { "type": "json", "path": "package.json", "jsonpath": "$.version" },
-        { "type": "generic", "path": "Dockerfile" },
-        { "type": "generic", "path": ".env" },
-        { "type": "generic", "path": "docker/local.env" },
-        { "type": "generic", "path": "docker/sandbox.env" }
-      ],
       "changelog-sections": [
         { "type": "feat", "section": "Features" },
         { "type": "fix", "section": "Bug Fixes" },

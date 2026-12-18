@@ -30,6 +30,13 @@ export async function middleware(request: NextRequest) {
     );
   }
 
+  // `/dynamic` is an internal prefix, so it should 404 when requested directly.
+  // Otherwise `/dynamic/preview/...` would skip the preview check below. Ignore
+  // case because `[frontend]` also matches `/Dynamic`.
+  if (/^\/dynamic(\/|$)/i.test(pathname)) {
+    return NextResponse.rewrite(new URL(`/dynamic${pathname}`, request.url));
+  }
+
   if (pathname.startsWith("/preview/")) {
     const session = await auth();
 
