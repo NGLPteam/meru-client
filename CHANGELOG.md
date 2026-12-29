@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/NGLPteam/meru-client/compare/v1.0.2...v1.0.3) (2026-12-29)
+
+
+### CI
+
+* skip CI, vercel deploys for release-please PRs ([b09351e](https://github.com/NGLPteam/meru-client/commit/b09351e544e9a80dab66317709aa0e54ebc5f93c))
+
 ## [1.0.2](https://github.com/NGLPteam/meru-client/compare/v1.0.1...v1.0.2) (2026-12-29)
 
 
