@@ -1,30 +1,41 @@
 name: "Build & Push Docker (meru-frontend)"
 
+# Called by release-please.yml on every push to main, so that a single build
+# can carry both the `latest` tag and, when a release was cut, the `release` tag.
+# workflow_dispatch allows rebuilding and pushing the image by hand.
 on:
-  push:
-    branches:
-      - main
-      - release
+  workflow_call:
+    inputs:
+      release:
+        description: "Whether this push created a release; adds the `release` tag."
+        type: boolean
+        default: false
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Also tag the image `release`"
+        type: boolean
+        default: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Docker meta
         id: meta
-        uses: docker/metadata-action@v6
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         with:
           images: |-
             registry.digitalocean.com/meru/meru-frontend
           tags: |-
             type=raw,value=latest,enable={{is_default_branch}}
-            type=raw,value=release,enable=${{ github.ref == 'refs/heads/release' }}
+            type=raw,value=release,enable=${{ inputs.release }}
           labels: |-
             service=meru-frontend
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v4
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
       - name: Install doctl
         uses: digitalocean/action-doctl@v2
         with:
@@ -33,7 +44,7 @@ jobs:
         run: |
           doctl registry login --expiry-seconds 600
       - name: Build and push
-        uses: docker/build-push-action@v7
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           cache-from: type=gha
           cache-to: type=gha,mode=max
