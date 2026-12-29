@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/NGLPteam/meru-client/compare/v1.0.1...v1.0.2) (2026-12-29)
+
+
+### CI
+
+* build docker image from the release-please workflow ([9273feb](https://github.com/NGLPteam/meru-client/commit/9273feb17cb94f4362e5534a958b77a65ac870e1))
+* validate PR titles against conventional commits ([9a2323c](https://github.com/NGLPteam/meru-client/commit/9a2323c629593b0bfbf5323e3553a056acca2f1f))
+
 ## [1.0.1](https://github.com/NGLPteam/meru-client/compare/v1.0.0...v1.0.1) (2026-12-29)
 
 
