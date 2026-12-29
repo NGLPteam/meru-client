@@ -222,6 +222,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.25.0":
+  version: 7.29.20
+  resolution: "@babel/runtime@npm:7.29.20"
+  checksum: 10c0/33ee4d1d255812ee17f6d8db14a0bcef7a123bb6b28efb239f01b39f6bc2ec5bfc92050b5763e22ab7b46a4a5e4d7143b472f8008c5d558816c268b9ae770cc7
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:^7.18.10, @babel/template@npm:^7.20.7, @babel/template@npm:^7.27.2":
   version: 7.27.2
   resolution: "@babel/template@npm:7.27.2"
@@ -6788,7 +6795,7 @@ __metadata:
     regenerator-runtime: "npm:^0.14.1"
     rehype-raw: "npm:^7.0.0"
     relay-compiler: "npm:^16.2.0"
-    relay-runtime: "npm:^16.2.0"
+    relay-runtime: "npm:^21.0.1"
     remark-gfm: "npm:^4.0.0"
     sharp: "npm:^0.33.4"
     tailwindcss: "npm:^3.4.15"
@@ -8641,7 +8648,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"relay-runtime@npm:16.2.0, relay-runtime@npm:^16.2.0":
+"relay-runtime@npm:16.2.0":
   version: 16.2.0
   resolution: "relay-runtime@npm:16.2.0"
   dependencies:
@@ -8649,6 +8656,17 @@ __metadata:
     fbjs: "npm:^3.0.2"
     invariant: "npm:^2.2.4"
   checksum: 10c0/770dc36203a3d0a7c285ac446ac601cfa8a87da2af8ee9a9cc3c5533c506655e457b276bc40c6e0f274556dce258b2407a5d17e6582bbc9902af5f1dd9081c3a
+  languageName: node
+  linkType: hard
+
+"relay-runtime@npm:^21.0.1":
+  version: 21.0.1
+  resolution: "relay-runtime@npm:21.0.1"
+  dependencies:
+    "@babel/runtime": "npm:^7.25.0"
+    fbjs: "npm:^3.0.2"
+    invariant: "npm:^2.2.4"
+  checksum: 10c0/f8eac31bc7820412ffa270f1f8daec088beeee961a6ba8d74b416bd591a64214b056d9a54082dce3ffe744fcea831db3d78d52906df70cbad06298a8ae7e3733
   languageName: node
   linkType: hard
 
