@@ -21,7 +21,6 @@ unscramble_env "NP--KC--REALM" NEXT_PUBLIC_KEYCLOAK_REALM
 unscramble_env "NP--KC--CLIENT_ID" NEXT_PUBLIC_KEYCLOAK_CLIENT_ID
 unscramble_env "NP--KC--URL" NEXT_PUBLIC_KEYCLOAK_URL
 unscramble_env "NP--API--URL" NEXT_PUBLIC_API_URL
-unscramble_env "NP--TUS--URL" NEXT_PUBLIC_TUS_URL
 unscramble_env "NP--FE--URL" NEXT_PUBLIC_FE_URL
 unscramble_env "NP--ADMIN--URL" NEXT_PUBLIC_ADMIN_URL
 
